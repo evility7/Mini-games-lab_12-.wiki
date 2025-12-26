@@ -762,6 +762,117 @@ table.MsoTableGrid
 
 <p class=MsoNormal align=center style='text-align:center'><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>Белорусский государственный технологический университет<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>Факультет информационных технологий<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>Кафедра программной инженерии<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>Тестирование модулей для проекта<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>По дисциплине «Основы Программной инженерии»<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>На тему «Игровой набор на </span><span lang=EN-US
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:EN-US'>C</span><span style='font-size:14.0pt;line-height:
+115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>++»<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><span style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><span style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU'>Выполнил:<o:p></o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><span style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU'>Студент 1 курса 6 группы<o:p></o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><span style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU'>Извеков Иван Александрович<o:p></o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><span style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU'>Преподаватель: Наркевич А. С.<o:p></o:p></span></p>
+
+<p class=MsoNormal align=right style='text-align:right'><span style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU'>2025, Минск<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
 mso-ansi-language:RU'>План тестирования проекта: &quot;Игровой набор на </span><span
 lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
 mso-ansi-language:EN-US'>C</span><span style='font-size:14.0pt;line-height:
