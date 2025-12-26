@@ -823,371 +823,390 @@ style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
 mso-ansi-language:RU'><span style='mso-spacerun:yes'> </span>Объем (Что
 тестируем):<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>1. Главный модуль (Меню):<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>1. Главный модуль (Меню):<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Отображение списка игр и пункта
-&quot;Выход&quot;.<o:p></o:p></span></i></p>
+&quot;Выход&quot;.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Навигация (выбор игры цифрой, реакция на
-неверный ввод).<o:p></o:p></span></i></p>
+неверный ввод).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Корректный переход к выбранной игре.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Корректный переход к выбранной игре.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Корректный выход из программы.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Корректный выход из программы.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>2. Игра &quot;Крестики-нолики&quot;:<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>2. Игра &quot;Крестики-нолики&quot;:<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Логика игры (победа по строкам,
-столбцам, диагоналям для обоих игроков).<o:p></o:p></span></i></p>
+столбцам, диагоналям для обоих игроков).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Обнаружение ничьей при заполненном поле.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Обнаружение ничьей при заполненном поле.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Проверка хода (нельзя поставить символ в
-занятую ячейку).<o:p></o:p></span></i></p>
+занятую ячейку).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Поочередность ходов.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Поочередность ходов.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>3. Игра &quot;</span></i></b><b><i><span
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>3. Игра &quot;</span></b><b><span
 lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Blackjack</span></i></b><b><i><span style='font-size:
-14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
-RU'>&quot;:<o:p></o:p></span></i></b></p>
+mso-ansi-language:EN-US;mso-bidi-font-style:italic'>Blackjack</span></b><b><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU;mso-bidi-font-style:italic'>&quot;:<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Корректность раздачи 2+ карт игроку и
-дилеру.<o:p></o:p></span></i></p>
+дилеру.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Логика подсчета очков (Туз = 1 или 11).<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Логика подсчета очков (Туз = 1 или 11).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Команды &quot;Взять&quot; (</span></i><i><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Команды &quot;Взять&quot; (</span><span
 lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Hit</span></i><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>) и
-&quot;Остановиться&quot; (</span></i><i><span lang=EN-US style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>Stand</span></i><i><span
+mso-ansi-language:EN-US;mso-bidi-font-style:italic'>Hit</span><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'>).<o:p></o:p></span></i></p>
+mso-ansi-language:RU;mso-bidi-font-style:italic'>) и &quot;Остановиться&quot; (</span><span
+lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:EN-US;mso-bidi-font-style:italic'>Stand</span><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU;mso-bidi-font-style:italic'>).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Автоматические действия дилера (добирает
-до 17+).<o:p></o:p></span></i></p>
+до 17+).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Определение победителя (игрок &gt;
-дилера, но ≤ 21; перебор и т.д.).<o:p></o:p></span></i></p>
+дилера, но ≤ 21; перебор и т.д.).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span><b>4. Игра &quot;Гонки&quot;:<o:p></o:p></b></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span><b>4. Игра &quot;Гонки&quot;:<o:p></o:p></b></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Логика движения машин
-(рандомизированное, но зависящее от &quot;скорости&quot;).<o:p></o:p></span></i></p>
+(рандомизированное, но зависящее от &quot;скорости&quot;).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Корректное отображение трассы и позиций.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Корректное отображение трассы и позиций.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Работа управления (если есть, например,
-ускорение/торможение, перестроение).<o:p></o:p></span></i></p>
+ускорение/торможение, перестроение).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span><b>5. Игра &quot;Виселица&quot;:<o:p></o:p></b></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span><b>5. Игра &quot;Виселица&quot;:<o:p></o:p></b></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Загадывание слова из заданного списка.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Загадывание слова из заданного списка.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Обработка буквенной попытки (учет
-регистра?).<o:p></o:p></span></i></p>
+регистра?).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Логика отображения угаданных букв и
-прогресса &quot;виселицы&quot;.<o:p></o:p></span></i></p>
+прогресса &quot;виселицы&quot;.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>     </span>· Подсчет попыток.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>     </span>· Подсчет попыток.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>     </span>· Определение победы (слово угадано) и
-поражения (закончились попытки).<o:p></o:p></span></i></p>
+поражения (закончились попытки).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span><b>6. Общие нефункциональные требования:<o:p></o:p></b></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span><b>6. Общие нефункциональные требования:<o:p></o:p></b></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span>· Устойчивость: Программа не должна падать
-при вводе некорректных данных (буквы вместо цифр, символы).<o:p></o:p></span></i></p>
+при вводе некорректных данных (буквы вместо цифр, символы).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span>· Удобство: Четкие инструкции для
-пользователя, понятный интерфейс.<o:p></o:p></span></i></p>
+пользователя, понятный интерфейс.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Ограничения (Что НЕ тестируем):<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>· Ограничения (Что НЕ
+тестируем):<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span>· Графический интерфейс (предполагается
-консольное приложение).<o:p></o:p></span></i></p>
+консольное приложение).<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Работу на разных операционных системах <o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Работу на разных операционных системах <o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span>· Эмуляцию &quot;взлома&quot; или глубокое
-тестирование безопасности.<o:p></o:p></span></i></p>
+тестирование безопасности.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span>· Производительность под экстремальной
-нагрузкой.<o:p></o:p></span></i></p>
+нагрузкой.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>2. Подход и стратегия<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>2. Подход и стратегия<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Методология:</span></i></b><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> </span></i><i><span lang=EN-US style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>Iterative</span></i><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> (пишем по частям).<o:p></o:p></span></i></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Методология:</span></b><span style='font-size:14.0pt;line-height:
+115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'> </span><span lang=EN-US style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:EN-US;mso-bidi-font-style:
+italic'>Iterative</span><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'> (пишем по частям).<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Уровни
-тестирования:<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Уровни тестирования:<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>1. Модульное (</span></i></b><b><i><span
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>1. Модульное (</span></b><b><span
 lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Unit</span></i></b><b><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>):</span></i></b><i><span
+mso-ansi-language:EN-US;mso-bidi-font-style:italic'>Unit</span></b><b><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> Тестируем ключевые функции каждой игры на уровне кода
-(например, функцию проверки победы в крестиках, функцию подсчета очков в </span></i><i><span
-lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Blackjack</span></i><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>).
-Инструменты: отладка вручную.<o:p></o:p></span></i></p>
+mso-ansi-language:RU;mso-bidi-font-style:italic'>):</span></b><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU;mso-bidi-font-style:italic'> Тестируем ключевые функции
+каждой игры на уровне кода (например, функцию проверки победы в крестиках,
+функцию подсчета очков в </span><span lang=EN-US style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US;
+mso-bidi-font-style:italic'>Blackjack</span><span style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;
+mso-bidi-font-style:italic'>). Инструменты: отладка вручную.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span><b>2. Интеграционное:</b> Проверяем, что
 главное меню корректно запускает каждый игровой модуль и возвращает управление
-обратно.<o:p></o:p></span></i></p>
+обратно.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>3. Системное:</span></i></b><i><span
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>3. Системное:</span></b><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> Полное тестирование всего приложения, как его увидит
-конечный пользователь.<o:p></o:p></span></i></p>
+mso-ansi-language:RU;mso-bidi-font-style:italic'> Полное тестирование всего
+приложения, как его увидит конечный пользователь.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Типы тестирования:<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Типы тестирования:<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Функциональное (основное):</span></i></b><i><span
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>· Функциональное (основное):</span></b><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> По сценариям ниже.<o:p></o:p></span></i></p>
+mso-ansi-language:RU;mso-bidi-font-style:italic'> По сценариям ниже.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Регрессионное:</span></i></b><i><span
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>· Регрессионное:</span></b><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> После внесения изменений в одну игру проверяем, что
-остальные и меню работают.<o:p></o:p></span></i></p>
+mso-ansi-language:RU;mso-bidi-font-style:italic'> После внесения изменений в
+одну игру проверяем, что остальные и меню работают.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Тестирование пользовательского интерфейса (</span></i></b><b><i><span
-lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>UI</span></i></b><b><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>): </span></i></b><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'>Удобочитаемость вывода в консоли.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Тестирование надежности:</span></i></b><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> Ввод некорректных данных.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Критерии начала
-тестирования:<o:p></o:p></span></i></b></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Исходный код проекта доступен и
-компилируется без ошибок.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Имеется описание игр.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Критерии успешного
-завершения:<o:p></o:p></span></i></b></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Выполнены все запланированные тест-кейсы
-(сценарии).<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Критические и блокирующие дефекты
-исправлены.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Основные сценарии использования всех 4 игр
-и меню работают корректно.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>3. Тестовая среда и
-данные<o:p></o:p></span></i></b></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Железо/ОС:</span></i></b><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> Персональный компьютер, </span></i><i><span lang=EN-US
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Windows</span></i><i><span lang=EN-US
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> </span></i><i><span style='font-size:14.0pt;line-height:
-115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>11 </span></i><i><span
-lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Pro</span></i><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Компилятор:</span></i></b><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> </span></i><i><span lang=EN-US style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>Visual</span></i><i><span
-lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> </span></i><i><span lang=EN-US style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>Studio</span></i><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'>.<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Среда выполнения:</span></i></b><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> Консоль </span></i><i><span lang=EN-US style='font-size:
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>· Тестирование
+пользовательского интерфейса (</span></b><b><span lang=EN-US style='font-size:
 14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
-EN-US'>cmd</span></i><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>.<o:p></o:p></span></i></p>
+EN-US;mso-bidi-font-style:italic'>UI</span></b><b><span style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;
+mso-bidi-font-style:italic'>): </span></b><span style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;
+mso-bidi-font-style:italic'>Удобочитаемость вывода в консоли.<o:p></o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Тестовые данные:<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'><span style='mso-spacerun:yes'>  </span>· Тестирование надежности:</span></b><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU;mso-bidi-font-style:italic'> Ввод некорректных данных.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Критерии начала тестирования:<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Исходный код проекта доступен и
+компилируется без ошибок.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Имеется описание игр.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Критерии успешного завершения:<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Выполнены все запланированные тест-кейсы
+(сценарии).<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Критические и блокирующие дефекты
+исправлены.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Основные сценарии использования всех 4 игр
+и меню работают корректно.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>3. Тестовая среда и данные<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Железо/ОС:</span></b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'> Персональный компьютер, </span><span lang=EN-US style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US;
+mso-bidi-font-style:italic'>Windows</span><span lang=EN-US style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+RU;mso-bidi-font-style:italic'> </span><span style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;
+mso-bidi-font-style:italic'>11 </span><span lang=EN-US style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US;
+mso-bidi-font-style:italic'>Pro</span><span style='font-size:14.0pt;line-height:
+115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Компилятор:</span></b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'> </span><span lang=EN-US style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:EN-US;mso-bidi-font-style:
+italic'>Visual</span><span lang=EN-US style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'> </span><span lang=EN-US style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:EN-US;mso-bidi-font-style:
+italic'>Studio</span><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Среда выполнения:</span></b><span style='font-size:14.0pt;line-height:
+115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'> Консоль </span><span lang=EN-US style='font-size:14.0pt;line-height:
+115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US;mso-bidi-font-style:
+italic'>cmd</span><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>· Тестовые данные:<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
 style='mso-spacerun:yes'>  </span>· Для &quot;Виселицы&quot; – фиксированный
-набор слов для тестов.<o:p></o:p></span></i></p>
+набор слов для тестов.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Для &quot;</span></i><i><span lang=EN-US
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Для &quot;</span><span lang=EN-US
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>Blackjack</span></i><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'>&quot;
-– возможно, симуляция конкретной колоды для предсказуемости в некоторых тестах.
-– тож самое , что и для гонок : переделаю потом это описание<o:p></o:p></span></i></p>
+mso-ansi-language:EN-US;mso-bidi-font-style:italic'>Blackjack</span><span
+style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
+mso-ansi-language:RU;mso-bidi-font-style:italic'>&quot; – возможно, симуляция
+конкретной колоды для предсказуемости в некоторых тестах. – тоже самое , что и
+для гонок : переделаю потом это описание<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><span
-style='mso-spacerun:yes'>  </span>· Для &quot;Гонок&quot; – возможность задать </span></i><i><span
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><span
+style='mso-spacerun:yes'>  </span>· Для &quot;Гонок&quot; – возможность задать </span><span
 lang=EN-US style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:EN-US'>seed</span></i><i><span style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU'> для
-генератора случайных чисел для воспроизводимости тестов. – пока хз , переделаю
-это описание<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>4. Объекты
-тестирования и Артефакты<o:p></o:p></span></i></b></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Что тестируем (тест
-кейсы):<o:p></o:p></span></i></p>
-
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>5. Ключевые
-тест-сценарии:<o:p></o:p></span></i></b></p>
-
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
-
-<p class=MsoNormal><i><span lang=EN-US style='font-size:14.0pt;line-height:
-115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>A</span></i><i><span
+mso-ansi-language:EN-US;mso-bidi-font-style:italic'>seed</span><span
 style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'>. Главное меню:<o:p></o:p></span></i></p>
+mso-ansi-language:RU;mso-bidi-font-style:italic'> для генератора случайных
+чисел для воспроизводимости тестов. – пока хз , переделаю это описание<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>4. Объекты тестирования и Артефакты<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>· Что
+тестируем (тест кейсы):<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>5. Ключевые тест-сценарии:<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:EN-US;mso-bidi-font-style:
+italic'>A</span><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>.
+Главное меню:<o:p></o:p></span></p>
 
 
 Действие | Ожидаемый результат | Результат тестирования   (успешно\|ошибка\|заблокирован)
@@ -1196,83 +1215,87 @@ mso-ansi-language:RU'>. Главное меню:<o:p></o:p></span></i></p>
 
 
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>1. Ввод любых
-символов, которые не соответствуют указанным в меню не приводят к сбою ни в
-одно из разделов программы. Все функции работают корректно и только после ввода
-нужных (указанных в описании) символов<span style='mso-spacerun:yes'>  </span><o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>1.
+Ввод любых символов, которые не соответствуют указанным в меню не приводят к
+сбою ни в одно из разделов программы. Все функции работают корректно и только
+после ввода нужных (указанных в описании) символов<span
+style='mso-spacerun:yes'>  </span><o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>2. Победа: угадать
-слово по буквам, не исчерпав свои попытки.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>2.
+Победа: угадать слово по буквам, не исчерпав свои попытки.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>3. Поражение: ввести
-неверные буквы до исчерпания попыток.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>3.
+Поражение: ввести неверные буквы до исчерпания попыток.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>4. Повтор букв: Ввод
-уже названной буквы не должен тратить попытку.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>4.
+Повтор букв: Ввод уже названной буквы не должен тратить попытку.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>5. Регистр: не имеет
-значения – правильные буквы засчитываются в любом регистре. При вводе
-некорректных данных вывод предупреждения и повторное ожидание ввода символа. <o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>5.
+Регистр: не имеет значения – правильные буквы засчитываются в любом регистре.
+При вводе некорректных данных вывод предупреждения и повторное ожидание ввода
+символа. <o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>6. Расписание и
-Ответственные<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>6. Расписание и Ответственные<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Модульные тесты:
-Извеков Иван, ФИТ, 1 курс, 6 группа, 2 подгруппа.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>·
+Модульные тесты: Извеков Иван, ФИТ, 1 курс, 6 группа, 2 подгруппа.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Интеграционное и
-системное тестирование: Тестировщик после завершения каждой игры и всего проекта
-(Извеков Иван, ФИТ, 1 курс, 6 группа, 2 подгруппа.). <o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>·
+Интеграционное и системное тестирование: Тестировщик после завершения каждой
+игры и всего проекта (Извеков Иван, ФИТ, 1 курс, 6 группа, 2 подгруппа.). <o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Приемочное
-тестирование: Финальный прогон преподавателем (Наркевич А.С.) по основным
-сценариям.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>·
+Приемочное тестирование: Финальный прогон преподавателем (Наркевич А.С.) по
+основным сценариям.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><b><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>7. Риски<o:p></o:p></span></i></b></p>
+<p class=MsoNormal><b><span style='font-size:14.0pt;line-height:115%;
+font-family:"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:
+italic'>7. Риски<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'><o:p>&nbsp;</o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Недостаточная
-детализация ТЗ: Неясные правила в играх.<o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>·
+Недостаточная детализация ТЗ: Неясные правила в играх.<o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· Нестабильность
-из-за случайности: В </span></i><i><span lang=EN-US style='font-size:14.0pt;
-line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>Blackjack</span></i><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'> и Гонках сложно воспроизвести баг. <o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>·
+Нестабильность из-за случайности: В </span><span lang=EN-US style='font-size:
+14.0pt;line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:
+EN-US;mso-bidi-font-style:italic'>Blackjack</span><span style='font-size:14.0pt;
+line-height:115%;font-family:"Times New Roman",serif;mso-ansi-language:RU;
+mso-bidi-font-style:italic'> и Гонках сложно воспроизвести баг. <o:p></o:p></span></p>
 
-<p class=MsoNormal><i><span style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:RU'>· &quot;Хрупкий&quot;
-</span></i><i><span lang=EN-US style='font-size:14.0pt;line-height:115%;
-font-family:"Times New Roman",serif;mso-ansi-language:EN-US'>UI</span></i><i><span
-style='font-size:14.0pt;line-height:115%;font-family:"Times New Roman",serif;
-mso-ansi-language:RU'>: Изменение текстовых сообщений ломает автоматические
-тесты (если они есть). <o:p></o:p></span></i></p>
+<p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>·
+&quot;Хрупкий&quot; </span><span lang=EN-US style='font-size:14.0pt;line-height:
+115%;font-family:"Times New Roman",serif;mso-ansi-language:EN-US;mso-bidi-font-style:
+italic'>UI</span><span style='font-size:14.0pt;line-height:115%;font-family:
+"Times New Roman",serif;mso-ansi-language:RU;mso-bidi-font-style:italic'>:
+Изменение текстовых сообщений ломает автоматические тесты (если они есть). <o:p></o:p></span></p>
 
 <!--EndFragment-->
 </body>
