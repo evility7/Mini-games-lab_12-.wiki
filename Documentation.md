@@ -165,5 +165,5 @@
 С блок-схемами модулей можно ознакомиться по ссылке: https://drive.google.com/file/d/1UzRv0seWOnQb0cemcl7VrnhcBzFKKLTw/view?usp=sharing   
 
 
-Ссылка на сайт проекта: file:///D:/%D0%9E%D0%9F%D0%98%201%20%D0%BA%D1%83%D1%80%D1%81/lab_12/document.html
+Ссылка на сайт проекта: https://github.com/evility7/Mini-games-lab_12-/blob/main/document_dark.html
 
