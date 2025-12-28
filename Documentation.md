@@ -100,7 +100,7 @@
  ![Диаграмма вариантов использования "Виселица"](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%20%D0%92%D0%B8%D1%81%D0%B5%D0%BB%D0%B8%D1%86%D0%B0.png)  
   
 Блок-схема  
-С блок-схемами модулей можно ознакомиться по ссылке: https://drive.google.com/file/d/1oKlKFwLZN3HZ84NpDJHmfgv_V31rClwD/view?usp=sharing
+С блок-схемами модулей можно ознакомиться по ссылке: https://drive.google.com/file/d/1Ik9wf2lTf8ZIDyOZWGEDN1_I26Xocwu0/view?usp=drive_link
 ### Модуль Blackjack  
 Программа "Blackjack" состоит из нескольких ключевых модулей, каждый из которых выполняет определённые функции, обеспечивая общую логику и взаимодействие игры.  
 ### Модуль Blackjack.cpp  
@@ -162,7 +162,7 @@
  ![Диаграмма](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%93%D0%BE%D0%BD%D0%BA%D0%B8.png)  
   
 Блок-схемы  
-С блок-схемами модулей можно ознакомиться по ссылке:    
+С блок-схемами модулей можно ознакомиться по ссылке: https://drive.google.com/file/d/1UzRv0seWOnQb0cemcl7VrnhcBzFKKLTw/view?usp=sharing   
 
 
 Ссылка на сайт проекта: file:///D:/%D0%9E%D0%9F%D0%98%201%20%D0%BA%D1%83%D1%80%D1%81/lab_12/document.html
