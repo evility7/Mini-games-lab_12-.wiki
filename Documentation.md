@@ -97,7 +97,7 @@
 •	Локализация консоли: Как игрок, я хочу корректный ввод/вывод кириллицы в консоли Windows, чтобы видеть нормальные символы.  
   
 Диаграмма вариантов использования  
- ![Диаграмма вариантов использования "Виселица"](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%20%D0%92%D0%B8%D1%81%D0%B5%D0%BB%D0%B8%D1%86%D0%B0.png)  
+ ![Диаграмма вариантов использования "Виселица"](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%92%D0%B8%D1%81%D0%B5%D0%BB%D0%B8%D1%86%D0%B0.png)  
   
 Блок-схема  
 С блок-схемами модулей можно ознакомиться по ссылке: https://drive.google.com/file/d/1Ik9wf2lTf8ZIDyOZWGEDN1_I26Xocwu0/view?usp=drive_link
@@ -120,7 +120,7 @@
 •	Локализация: Как игрок, я хочу видеть корректный вывод кириллицы и символов мастей, чтобы интерфейс был приятным.  
   
 Диаграмма вариантов использования  
-![Диаграмма](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20Blackjack.png)  
+![Диаграмма](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%91%D0%BB%D1%8D%D0%BA-%D0%94%D0%B6%D0%B5%D0%BA.jpg)  
    
 Блок-схемы  
 С блок-схемами модулей можно ознакомиться по ссылке: https://drive.google.com/drive/folders/1DT74j2qSBktCVqq-oOCObdDqkvBmWe6J?usp=drive_link .    
@@ -145,7 +145,7 @@
 •	Повтор игры: как игрок, я хочу быстро начать новую игру или выйти, чтобы контролировать время.  
   
 Диаграмма вариантов использования:   
-![Диаграмма](https://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%B8%D0%BA%D0%B8_%D0%BD%D0%BE%D0%BB%D0%B8%D0%BA%D0%B8.png)	 
+![Диаграмма](hhttps://github.com/evility7/Mini-games-lab_12-/blob/main/images/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%B8%D0%BA%D0%B8_%D0%BD%D0%BE%D0%BB%D0%B8%D0%BA%D0%B8.png)	 
   
 Блок-схемы
    
